@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Campus Request Triage</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css">
+<script src="app.js" defer></script><script src="motion.js" defer></script></head>
+<body><main><header><h1>Campus Request Triage</h1><p>Run the Python tool with sample data and inspect the results.</p></header>
+<section id="triage">
+<div><h2>Campus Request Triage</h2><p>Enter a sample help-desk ticket. The classifier and evaluation use a small synthetic dataset.</p>
+<form data-tool="triage"><label>Request<textarea name="message" required maxlength="500" rows="3">wifi network not working</textarea></label><button>Classify request</button></form></div>
+<div class="result" aria-label="Classification and evaluation" aria-live="polite">Classify a request to see the route and held-out results.</div>
+</section>
+</main></body></html>

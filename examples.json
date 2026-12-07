@@ -1,0 +1,20 @@
+{
+  "train": [
+    ["it", "wifi network keeps disconnecting"],
+    ["it", "need to reset the portal password"],
+    ["it", "computer cannot connect to wifi network"],
+    ["facilities", "water leak near lab door"],
+    ["facilities", "classroom door lock damaged"],
+    ["facilities", "report broken fan and water leak"],
+    ["registrar", "need official transcript for application"],
+    ["registrar", "request academic transcript and enrollment letter"],
+    ["registrar", "where can I get an enrollment certificate"]
+  ],
+  "holdout": [
+    ["it", "network wifi not working"],
+    ["facilities", "there is a water leak by the door"],
+    ["registrar", "can I request an enrollment transcript"],
+    ["review", "hello I need help"],
+    ["review", "wifi and water leak in the lab"]
+  ]
+}
