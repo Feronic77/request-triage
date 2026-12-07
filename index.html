@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Route a campus help-desk request and see how the model performed on five held-out examples."><title>Campus Request Triage | Live demo</title>
+<link rel="stylesheet" href="demo.css"><link rel="stylesheet" href="motion.css">
+<script src="demo.js" defer></script><script src="motion.js" defer></script></head>
+<body class="triage"><a class="skip" href="#content">Skip to content</a>
+<header class="topbar"><div class="shell"><a class="brand" href="./"><span aria-hidden="true">C</span>Campus Request Triage</a>
+<nav aria-label="Project links"><a href="https://feronic77.github.io/project-demos/">All demos</a><a href="https://github.com/Feronic77/request-triage">Source</a></nav></div></header>
+<main class="shell" id="content">
+<section class="hero"><div><p class="eyebrow">Applied machine learning</p><h1>Ticket classifier</h1><p>Route a campus help-desk request and see how the model performed on five held-out examples.</p></div><p class="runtime" id="runtime-status" role="status">Starting Python</p></section>
+<div class="workspace">
+<section class="surface input-panel"><h2>Sample input</h2><p class="hint">The dataset is synthetic. Compare expected and predicted routes below, especially the mixed-topic ticket.</p>
+<form data-tool="triage"><label for="message">Campus request</label><textarea id="message" name="message" required maxlength="500" rows="4">wifi network not working</textarea>
+<div class="examples" aria-label="Example requests">
+<button class="quiet" type="button" data-example="wifi network not working">Wi-Fi issue</button>
+<button class="quiet" type="button" data-example="water leak by the lab door">Water leak</button>
+<button class="quiet" type="button" data-example="wifi and water leak in the lab">Mixed request</button>
+</div><div class="actions"><button type="submit">Classify request</button><button type="reset" class="quiet">Reset sample</button></div></form></section>
+<section class="surface result-panel"><h2>Results</h2><p class="hint">Results are calculated in your browser.</p><div class="result" aria-live="polite" aria-busy="true">Starting Python in your browser…</div></section>
+</div>
+<footer>Python runs locally in this page. These demos use sample records.</footer>
+</main></body></html>
